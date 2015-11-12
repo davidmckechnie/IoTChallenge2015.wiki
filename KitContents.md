@@ -30,3 +30,5 @@ Useful for debugging and indicating what your device is up to. You can check the
 **[[Piezo Speaker]]**
 
 **[[Temperature Sensor]]**
+
+**[[GPS Receiver]]**
