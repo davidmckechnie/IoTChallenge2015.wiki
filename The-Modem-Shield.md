@@ -111,7 +111,7 @@ for (i = 0; i < HEXString.length(); i += 3) {
 ### Other useful commands
 There are other useful commands to interact with the modem, summarized below:
 * `AT+DR` queries the datarate, and `AT+DR=x` sets it. DR=0 is the slowest, but the longest range, while DR=3 is the fastest, but with shorter range.
-* `AT+ADR` queries the automatic datarate state, and `AT+DR=x` sets it `ON` or `OFF`. The modem will have the datarate set by the network unless you turn this OFF (and then you can use `AT+DR`, above).
+* `AT+ADR` queries the automatic datarate state, and `AT+ADR=x` sets it `ON` or `OFF`. The modem will have the datarate set by the network unless you turn this OFF (and then you can use `AT+DR`, above).
 * `AT+LOWPOWER` puts the modem to sleep. You will **need to use this to save battery life**. The modem will wake up again as soon as any character is sent on UART again, and can take 5 ms to do so e.g.:
 
 ```C
