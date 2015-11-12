@@ -28,3 +28,5 @@ Useful for debugging and indicating what your device is up to. You can check the
 3 devices in one! [The product page](https://www.tiny-circuits.com/tiny-shield-9axis.html) has all the information, but using this module you can sense orientation (gyro), acceleration, and direction (compass).
 
 **[[Piezo Speaker]]**
+
+**[[Temperature Sensor]]**
