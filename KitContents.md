@@ -10,9 +10,9 @@ The developer kit has the following parts in it:
 
 It's made by TinyCircuits, and the [product page is here](https://www.tiny-circuits.com/tinyduino-processor-board.html). If you have used an Arduino Uno before, it's a lot like that, just smaller. In fact, most example code you can find for the Uno will run without modification.
 
-**The Modem Shield**
+**[The Modem Shield](http://)**
 
-This shield has the LoRaWAN stack implemented on it (running is a standalone microprocessor) which handles all the network signalling for you. It operates at around 915 MHz and you interact using UART commands. The shield has its own wiki page, which you should read.
+Provides LoRaWAN communication.
 
 **TinyShield USB**
 
