@@ -58,6 +58,12 @@ If you managed to get the ID and keys correct for you modem, then you should be 
 * `AT+MSGHEX="11 22 33 AA BB FF"[CR][LF]` This will send a specific byte sequence (represented in hex format) to the network. This is for more advanced use, if you aren't going to follow the standard message format and want to pack data in tightly to your own special format.
 * `AT+MSGHEX="11 22 33 AA BB FF"[CR][LF]` Send a byte sequence, and request an acknowledgement.
 
+In addition, you can use different ports to send messages. For the challenge, **everything will be on Port 1**, so make sure you set this:
+```
+> AT+PORT=1[CR][LF]
++PORT: OK[CR][LF]
+```
+
 For now, just try `AT+CMSG="Hello World"[CR][LF]` or similar.
 ```
 > AT+CMSG="Hello World"[CR][LF]
@@ -100,3 +106,16 @@ for (i = 0; i < HEXString.length(); i += 3) {
     val += hexarray[i+1] > 0x39 ? (hexarray[i+1] - 'A') : (hexarray[i+1] - '0');
     ASCIIValue += val;
   }
+```
+
+### Other useful commands
+There are other useful commands to interact with the modem, summarized below:
+* `AT+DR` queries the datarate, and `AT+DR=x` sets it. DR=0 is the slowest, but the longest range, while DR=3 is the fastest, but with shorter range.
+* `AT+ADR` queries the automatic datarate state, and `AT+DR=x` sets it `ON` or `OFF`. The modem will have the datarate set by the network unless you turn this OFF (and then you can use `AT+DR`, above).
+* `AT+LOWPOWER` puts the modem to sleep. You will **need to use this to save battery life**. The modem will wake up again as soon as any character is sent on UART again, and can take 5 ms to do so e.g.:
+
+```C
+mySerial.write("A"); // Send any character to wake-up the modem
+delay(5); // Wait for the modem to wake up
+mySerial.write("AT+CMSG=Hello");
+```
