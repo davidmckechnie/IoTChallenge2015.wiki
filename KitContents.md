@@ -12,7 +12,7 @@ It's made by TinyCircuits, and the [product page is here](https://www.tiny-circu
 
 **[[The Modem Shield]]**
 
-Provides LoRaWAN communication.
+Provides LoRaWAN communication. There's a whole page devoted to this, which you should take your time to understand.
 
 **TinyShield USB**
 
@@ -20,6 +20,11 @@ This shield provides power for the stack (when not running on battery) and USB s
 
 **[[Tiny Ambient Light Sensor]]**
 
-Use this board to get a reading on the light levels!
+**Tiny LED Indicator**
 
-**
+Useful for debugging and indicating what your device is up to. You can check the [product page](https://www.tiny-circuits.com/tiny-shield-16-edge-led.html) for examples, and also have a look at the example code provided for the [[Tiny Ambient Light Sensor]].
+
+**Tiny 9-Axis IMU**
+3 devices in one! [The product page](https://www.tiny-circuits.com/tiny-shield-9axis.html) has all the information, but using this module you can sense orientation (gyro), acceleration, and direction (compass).
+
+**[[Piezo Speaker]]**
