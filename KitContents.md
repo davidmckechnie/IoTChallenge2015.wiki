@@ -7,27 +7,18 @@ Once you're familiar with the kit, run through the tutorial code to get hands on
 The developer kit has the following parts in it:
 
 ### Core components
-**TinyDuino Processor Board**
+**TinyDuino Processor Board** It's made by TinyCircuits, and the [product page is here](https://www.tiny-circuits.com/tinyduino-processor-board.html). If you have used an Arduino Uno before, it's a lot like that, just smaller. In fact, most example code you can find for the Uno will run without modification.
 
-It's made by TinyCircuits, and the [product page is here](https://www.tiny-circuits.com/tinyduino-processor-board.html). If you have used an Arduino Uno before, it's a lot like that, just smaller. In fact, most example code you can find for the Uno will run without modification.
+**[[The Modem Shield]]** Provides LoRaWAN communication. There's a whole page devoted to this, which you should take your time to understand.
 
-**[[The Modem Shield]]**
-
-Provides LoRaWAN communication. There's a whole page devoted to this, which you should take your time to understand.
-
-**TinyShield USB**
-
-This shield provides power for the stack (when not running on battery) and USB serial data for programming and local communication. You probably won't use the USB shield once you have your device "complete".  [Product page here](https://www.tiny-circuits.com/tinyshield-usb.html)
+**TinyShield USB** This shield provides power for the stack (when not running on battery) and USB serial data for programming and local communication. You probably won't use the USB shield once you have your device "complete".  [Product page here](https://www.tiny-circuits.com/tinyshield-usb.html)
 
 ### Other sensors
 **[[Tiny Ambient Light Sensor]]**
 
-**Tiny LED Indicator**
+**Tiny LED Indicator** Useful for debugging and indicating what your device is up to. You can check the [product page](https://www.tiny-circuits.com/tiny-shield-16-edge-led.html) for examples, and also have a look at the example code provided for the [[Tiny Ambient Light Sensor]].
 
-Useful for debugging and indicating what your device is up to. You can check the [product page](https://www.tiny-circuits.com/tiny-shield-16-edge-led.html) for examples, and also have a look at the example code provided for the [[Tiny Ambient Light Sensor]].
-
-**Tiny 9-Axis IMU**
-3 devices in one! [The product page](https://www.tiny-circuits.com/tiny-shield-9axis.html) has all the information, but using this module you can sense orientation (gyro), acceleration, and direction (compass).
+**Tiny 9-Axis IMU** 3 devices in one! [The product page](https://www.tiny-circuits.com/tiny-shield-9axis.html) has all the information, but using this module you can sense orientation (gyro), acceleration, and direction (compass).
 
 **[[Temperature Sensor]]**
 
